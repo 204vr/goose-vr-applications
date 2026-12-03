@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101510">
+  <title>Goose VR | Applications</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/"><span class="brand-mark">G</span><span>GOOSE <b>VR</b></span></a>
+    <a class="admin-link" href="/admin.html">Staff portal</a>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span class="dot"></span> OFFICIAL APPLICATIONS</div>
+      <h1>Be part of<br><span>the flock.</span></h1>
+      <p class="intro">Help shape the Goose VR community. Choose the application that fits you and tell us what you could bring to the team.</p>
+      <div class="hero-note"><span>✦</span> Be genuine. Be respectful. Be Goose.</div>
+    </section>
+
+    <section class="application-area">
+      <div class="section-heading">
+        <div><div class="eyebrow">JOIN THE TEAM</div><h2>Choose your path</h2></div>
+        <span class="step">01 / 02</span>
+      </div>
+      <div class="choice-grid">
+        <button class="choice active" data-type="Staff" type="button">
+          <span class="choice-icon">✧</span><span class="choice-title">Staff team</span>
+          <span class="choice-desc">Help moderate, support players and keep the community welcoming.</span>
+          <span class="choice-action">APPLY FOR STAFF ↗</span>
+        </button>
+        <button class="choice" data-type="Content Creator" type="button">
+          <span class="choice-icon">▶</span><span class="choice-title">Content creator</span>
+          <span class="choice-desc">Make videos, clips and community content featuring Goose VR.</span>
+          <span class="choice-action">APPLY AS CREATOR ↗</span>
+        </button>
+      </div>
+
+      <form id="application-form" class="form-card">
+        <div class="form-top"><div><div class="eyebrow">APPLICATION FORM</div><h2 id="form-title">Staff application</h2></div><span class="pill">OPEN</span></div>
+        <input type="hidden" id="type" value="Staff">
+        <div class="fields">
+          <label>VR / game username *<input name="username" maxlength="60" required placeholder="Your in-game username"></label>
+          <label>Age *<input name="age" required maxlength="10" placeholder="Your age"></label>
+          <label class="wide">Contact method *<input name="contact" required maxlength="120" placeholder="Discord username or another safe contact method"></label>
+          <label class="wide">Why do you want to join? *<textarea name="experience" required maxlength="3000" rows="4" placeholder="Tell us about yourself and why you're interested..."></textarea></label>
+          <label class="wide">Relevant links (optional)<input name="links" maxlength="1000" placeholder="Channel, portfolio or other relevant links"></label>
+          <label class="wide" id="extra-label">Why would you make a good staff member? *<textarea name="answers" required maxlength="5000" rows="4" placeholder="Give an example of how you would help the community..."></textarea></label>
+        </div>
+        <p class="privacy">Only submit information you're comfortable sharing with the Goose VR application team. Don't include passwords or private personal information.</p>
+        <button class="submit" type="submit">SUBMIT APPLICATION <span>↗</span></button>
+        <p id="message" class="message" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <footer><span>GOOSE VR</span><span>APPLICATIONS PORTAL</span></footer>
+  <script src="/app.js"></script>
+</body>
+</html>

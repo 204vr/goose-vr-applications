@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Goose VR | Staff Portal</title><link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="/"><span class="brand-mark">G</span><span>GOOSE <b>VR</b></span></a><a class="admin-link" href="/">Back to applications</a></header>
+  <main class="admin-main">
+    <div class="eyebrow">PRIVATE AREA</div><h1 class="admin-title">Application <span>review.</span></h1>
+    <section class="form-card login-card" id="login-card">
+      <h2>Staff portal login</h2><p class="intro small">Enter the admin password configured by the site owner.</p>
+      <label>Admin password<input id="password" type="password" autocomplete="current-password" placeholder="Admin password"></label>
+      <button class="submit" id="login" type="button">OPEN DASHBOARD ↗</button><p id="login-message" class="message"></p>
+    </section>
+    <section id="dashboard" hidden>
+      <div class="dashboard-head"><h2>Submitted applications</h2><button class="refresh" id="refresh">REFRESH ↻</button></div>
+      <div id="applications" class="applications-list"></div>
+    </section>
+  </main>
+  <footer><span>GOOSE VR</span><span>PRIVATE STAFF PORTAL</span></footer>
+  <script src="/admin.js"></script>
+</body></html>
